@@ -7,3 +7,10 @@ def sin(x, degrees=False):
     if degrees:
         x = math.radians(x)
     return math.sin(x)
+
+
+def cos(x, degrees=False):
+    """Косинус. Если degrees=True, x задан в градусах."""
+    if degrees:
+        x = math.radians(x)
+    return math.cos(x)
