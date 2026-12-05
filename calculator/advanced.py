@@ -12,3 +12,10 @@ def mod(a, b):
 def power(a, b):
     """Возведение a в степень b."""
     return math.pow(a, b)
+
+
+def sqrt(a):
+    """Квадратный корень. Для отрицательных чисел - ошибка ValueError."""
+    if a < 0:
+        raise ValueError("Корень из отрицательного числа")
+    return math.sqrt(a)
