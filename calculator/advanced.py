@@ -24,3 +24,8 @@ def sqrt(a):
 def floor(a):
     """Округление в меньшую сторону."""
     return math.floor(a)
+
+
+def ceil(a):
+    """Округление в большую сторону."""
+    return math.ceil(a)
