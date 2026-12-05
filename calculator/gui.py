@@ -2,6 +2,7 @@
 import tkinter as tk
 
 from calculator import basic
+from calculator import memory, scientific
 
 
 class CalculatorApp:
@@ -30,6 +31,15 @@ class CalculatorApp:
         self.build_main_buttons()
 
         # ===== ДОПОЛНИТЕЛЬНЫЕ КНОПКИ =====
+        # --- Кнопки участника C ---
+        self.memory = memory.Memory()
+        self.add_button("sin", 6, 0, lambda: self.press_unary(lambda x: scientific.sin(x, degrees=True)))
+        self.add_button("cos", 6, 1, lambda: self.press_unary(lambda x: scientific.cos(x, degrees=True)))
+        self.add_button("MC", 7, 0, self.memory.clear)
+        self.add_button("MR", 7, 1, lambda: self.set_value(self.memory.recall()))
+        self.add_button("M+", 7, 2, lambda: self.memory.add(self.get_value()))
+        self.add_button("M−", 7, 3, lambda: self.memory.subtract(self.get_value()))
+        self.add_button("MS", 7, 4, lambda: self.memory.store(self.get_value()))
 
     # ---------- кнопки ----------
     def add_button(self, text, row, col, command):
