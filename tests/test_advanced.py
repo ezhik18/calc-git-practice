@@ -27,6 +27,16 @@ class TestAdvanced(unittest.TestCase):
         with self.assertRaises(ValueError):
             advanced.sqrt(-1)
 
+    def test_floor(self):
+        self.assertEqual(advanced.floor(2.7), 2)
+        self.assertEqual(advanced.floor(-2.1), -3)
+        self.assertEqual(advanced.floor(5), 5)
+
+    def test_ceil(self):
+        self.assertEqual(advanced.ceil(2.1), 3)
+        self.assertEqual(advanced.ceil(-2.7), -2)
+        self.assertEqual(advanced.ceil(5), 5)
+
 
 if __name__ == "__main__":
     unittest.main()
