@@ -20,3 +20,7 @@ class Memory:
     def subtract(self, x):
         """M- - вычесть число из памяти."""
         self.value -= x
+
+    def clear(self):
+        """MC - очистить память."""
+        self.value = 0.0
