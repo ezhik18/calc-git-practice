@@ -19,3 +19,8 @@ def sqrt(a):
     if a < 0:
         raise ValueError("Корень из отрицательного числа")
     return math.sqrt(a)
+
+
+def floor(a):
+    """Округление в меньшую сторону."""
+    return math.floor(a)
