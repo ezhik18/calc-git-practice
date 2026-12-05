@@ -10,6 +10,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y python3-venv python3-tk dpkg-dev
       - name: Build .deb
         run: bash packaging/build_deb.sh
       - uses: actions/upload-artifact@v4
