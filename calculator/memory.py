@@ -12,3 +12,11 @@ class Memory:
     def recall(self):
         """MR - вернуть значение из памяти."""
         return self.value
+
+    def add(self, x):
+        """M+ - прибавить число к памяти."""
+        self.value += x
+
+    def subtract(self, x):
+        """M- - вычесть число из памяти."""
+        self.value -= x
