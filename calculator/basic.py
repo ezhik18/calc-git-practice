@@ -9,3 +9,8 @@ def add(a, b):
 def subtract(a, b):
     """Вычитание."""
     return a - b
+
+
+def multiply(a, b):
+    """Умножение."""
+    return a * b
