@@ -2,6 +2,7 @@
 import tkinter as tk
 
 from calculator import basic
+from calculator import advanced
 
 
 class CalculatorApp:
@@ -30,6 +31,14 @@ class CalculatorApp:
         self.build_main_buttons()
 
         # ===== ДОПОЛНИТЕЛЬНЫЕ КНОПКИ =====
+        # --- Кнопки участника B ---
+        self.binary_ops["mod"] = advanced.mod
+        self.binary_ops["xʸ"] = advanced.power
+        self.add_button("mod", 5, 0, lambda: self.press_binary("mod"))
+        self.add_button("xʸ", 5, 1, lambda: self.press_binary("xʸ"))
+        self.add_button("√", 5, 2, lambda: self.press_unary(advanced.sqrt))
+        self.add_button("floor", 5, 3, lambda: self.press_unary(advanced.floor))
+        self.add_button("ceil", 5, 4, lambda: self.press_unary(advanced.ceil))
 
     # ---------- кнопки ----------
     def add_button(self, text, row, col, command):
