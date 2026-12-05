@@ -1,0 +1,5 @@
+#!/bin/sh
+set -e
+rm -rf /usr/lib/calculator/__pycache__ /usr/lib/calculator/calculator/__pycache__
+echo "Удаление калькулятора..."
+exit 0
