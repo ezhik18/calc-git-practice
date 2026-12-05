@@ -1,0 +1,10 @@
+Package: calculator
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3, python3-tk
+Maintainer: Ilya Sukharev <ligibar.yt306@gmail.com>
+Description: Simple GUI calculator
+ Educational team project: calculator with basic and
+ scientific operations and memory functions.
